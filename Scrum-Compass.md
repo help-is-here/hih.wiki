@@ -8,7 +8,7 @@ This is the only sprint we have. When you only have one of something, it's valua
 
 ### What can be done this sprint?
 Here's the feature map!
-
+[Feature map in miro)[https://miro.com/welcomeonboard/c0RWT2N6MU1mMmdDS1hCMWg2NDRvNG03aXNNSjEyTjNYZ0FzM0FDc0prV2E5UDc1c3gzc0ZHaHVCRFRyOTVYSHwzNDU4NzY0NTczOTkzMTI3OTY4fDI=?share_link_id=636877180072]
 ### How will the chosen work get done?
 Since this is on a volunteer basis, there is no requirement except being willing to finish work you start or responsibly transfer it to someone else. The timeline is made up.
 
