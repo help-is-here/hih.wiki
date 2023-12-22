@@ -31,6 +31,8 @@ There is one backlog and it holds everything! Bugs, features, and issues all go 
 
 # The definition of done
 Abi will maintain acceptance criteria for every feature. That criteria is always open to discussion and input. In an attempt to give creative freedom to the creatives among us, any design choices/decisions/implementations outside the acceptance criteria are acceptable and encouraged! Hopefully this balances the need for requirements while keeping things nice and low pressure.
+- If the definition of done is met but you want more to be done, feel free to open a new ticket!
+- Don't be afraid to discuss with the team if you're unsure if you're done or not.
 
 # Resources
 [The scrum guide](https://scrumguides.org/scrum-guide.html)
